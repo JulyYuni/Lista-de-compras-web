@@ -1,0 +1,92 @@
+    <!-- ===================== HEAD ===================== -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/global.css"> <!-- #Puxando css -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet"> <!-- #Puxando fontes -->
+</head>
+
+<body>
+    
+     <div id="overlay"></div>
+    <!-- ===================== HEADER ===================== -->
+
+    <header>
+
+        <div class="header">
+            <h1>Lista de compras</h1>
+            <p id="quantity-items"></p>
+        </div>
+
+    </header>
+
+    <!-- ===================== EMPTY CART ===================== -->
+    <div class="empty-cart">
+        <img class="image" id="cart-image" src="assets/images/shopping-cart.svg" alt="Carrinho de compras">
+        <h2>Nenhum item na lista ainda</h2>
+        <p>Toque em "+ Adicionar item" para começar</p>
+    </div>
+
+    <!-- ===================== CART WITH ITEMS ===================== -->
+    <div class="cart-with-items"></div>
+
+    <!-- ===================== ADD & EDIT BUTTONS ===================== -->
+    <div class="add-edit-buttons">
+        <button id="open-add-menu-button">
+            <span>+ Adicionar item</span>
+        </button>
+
+        <button id="open-edit-menu-button">
+            <img class="image" id="pencil-image" src="assets/images/pencil.svg" alt="Lápis">
+            <span>Editar lista</span>
+        </button>
+
+    </div>
+
+    <!-- ===================== ADD ITEMS SCREEN ===================== -->
+    <div class="add-items-screen">
+        <div class="add-items-screen-head">
+            <h3>Adicionar item</h3>
+            <button class="close-button">X</button>
+        </div>
+        <div class="forms">
+            <div class="form">
+                <span>NOME DO ITEM</span>
+                <input class="item-form" id="name-item" type="text" name="nameItem" placeholder="Ex: Leite integral">
+            </div>
+            <div class="form">
+                <span>QUANTIDADE (OPICIONAL)</span>
+                <input class="item-form" id="quantity-item" type="text" name="quantityItem" placeholder="Ex: 2 unidades, 500g...">
+            </div>
+
+            <div class="add-cancel-buttons">
+                <button class="close-button" id="cancel-button">
+                    <span>Cancelar</span>
+                </button>
+                <button id="add-item-button">
+                    <span>Adicionar</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== EDIT ITEMS SCREEN ===================== -->
+    <div class="edit-items-screen">
+        <div class="edit-items-screen-head">
+            <h3>Editar lista</h3>
+            <button class="close-button">X</button>
+        </div>
+
+        <div class="edit-items-list"></div>
+
+        <button class="close-button" id="finish-button">
+            <span>Concluir</span>
+        </button>
+            
+    </div>
+    <script src="script.js"></script>
+</body>
